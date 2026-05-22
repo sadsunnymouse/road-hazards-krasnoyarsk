@@ -1,0 +1,16 @@
+
+krasnoyarsk_vector.gpkg
+srtm_krasnoyarsk_clipped.tif
+danger_zones.gpkg
+danger_map.html
+
+__pycache__/
+*.pyc
+.vscode/
+.idea/data_traffic_accidents_126_parquet/
+strm_frames/
+siberian-fed-district.gpkg
+*.parquet
+*.gpkg
+*.tif
+.coverage
